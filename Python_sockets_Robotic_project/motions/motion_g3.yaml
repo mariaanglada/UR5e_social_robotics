@@ -1,0 +1,63 @@
+sequence_name: handshake_student_01
+
+steps:
+  - name: init
+    motion: moveJ
+    joints_deg: [-60, -65, -100, 170, -60, 0]
+    acceleration: 1.2
+    velocity: 0.5
+    time: 4.0
+    blend: 0.0
+
+  - name: raise_hand
+    motion: moveL
+    target_xyz_mm: [-100, -350, 500]
+    target_rpy_deg: [0, 0, 90]
+    acceleration: 1.2
+    velocity: 0.15
+    time: 1.5
+    blend: 0.0
+
+  - name: wave_right
+    motion: moveL
+    target_xyz_mm: [100, -350, 500]
+    target_rpy_deg: [0, 0, 90]
+    acceleration: 1.2
+    velocity: 0.15
+    time: 1.5
+    blend: 0.0
+
+  - name: wave_left
+    motion: moveL
+    target_xyz_mm: [-100, -350, 500]
+    target_rpy_deg: [0, 0, 90]
+    acceleration: 1.2
+    velocity: 0.15
+    time: 1.5
+    blend: 0.0
+
+  - name: wave_right_2
+    motion: moveL
+    target_xyz_mm: [100, -350, 500]
+    target_rpy_deg: [0, 0, 90]
+    acceleration: 1.2
+    velocity: 0.15
+    time: 1.5
+    blend: 0.0
+
+  - name: wave_left_2
+    motion: moveL
+    target_xyz_mm: [-100, -350, 500]
+    target_rpy_deg: [0, 0, 90]
+    acceleration: 1.2
+    velocity: 0.15
+    time: 1.5
+    blend: 0.0
+
+  - name: init
+    motion: moveJ
+    joints_deg: [-60, -65, -100, 170, -60, 0]
+    acceleration: 1.2
+    velocity: 0.5
+    time: 1.5
+    blend: 0.0

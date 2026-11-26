@@ -21,6 +21,7 @@ MOTIONS = {
     "init": "motions/init.yaml",
     "handshake": "motions/handshake.yaml",
     "give5": "motions/give5.yaml",
+    "motion_g3": "motions/motion_g3.yaml",
 }
 
 
