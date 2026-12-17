@@ -12,6 +12,7 @@ common:
 
 steps:
   - name: home_start
+    motion_type: moveJ
     target_xyz: [0, -400, 500]
     target_rpy: [90.0, 0.0, 0.0]
     seed_from_joint_states: false
@@ -20,6 +21,7 @@ steps:
     sleep_after: 1.0
 
   - name: raise_hand
+    motion_type: planned
     target_xyz: [-100, -350, 500]
     target_rpy: [90.0, 0.0, 0.0]
     seed_from_joint_states: true
@@ -27,6 +29,7 @@ steps:
     sleep_after: 0.5
 
   - name: wave_right
+    motion_type: planned
     target_xyz: [100, -350, 500]
     target_rpy: [90.0, 0.0, 0.0]
     seed_from_joint_states: true
@@ -34,6 +37,7 @@ steps:
     sleep_after: 0.2
 
   - name: wave_left
+    motion_type: planned
     target_xyz: [-100, -350, 500]
     target_rpy: [90.0, 0.0, 0.0]
     seed_from_joint_states: true
@@ -41,6 +45,7 @@ steps:
     sleep_after: 0.2
 
   - name: wave_right_2
+    motion_type: planned
     target_xyz: [100, -350, 500]
     target_rpy: [90.0, 0.0, 0.0]
     seed_from_joint_states: true
@@ -48,6 +53,7 @@ steps:
     sleep_after: 0.2
 
   - name: wave_left_2
+    motion_type: planned
     target_xyz: [-100, -350, 500]
     target_rpy: [90.0, 0.0, 0.0]
     seed_from_joint_states: true
@@ -55,6 +61,7 @@ steps:
     sleep_after: 0.5
 
   - name: home_end
+    motion_type: planned
     target_xyz: [0, -400, 500]
     target_rpy: [90.0, 0.0, 0.0]
     seed_from_joint_states: false
